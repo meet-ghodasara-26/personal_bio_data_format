@@ -1,0 +1,10 @@
+{
+  "images": [
+    { "id": 1, "src": "/images/gallery/g1.jpg", "alt": "Arjun at family function", "caption": "Family Celebration" },
+    { "id": 2, "src": "/images/gallery/g2.jpg", "alt": "Arjun travel photo", "caption": "Trip to Himalayas" },
+    { "id": 3, "src": "/images/gallery/g3.jpg", "alt": "Arjun formal photo", "caption": "Office Event" },
+    { "id": 4, "src": "/images/gallery/g4.jpg", "alt": "Arjun outdoor photo", "caption": "Weekend Trek" },
+    { "id": 5, "src": "/images/gallery/g5.jpg", "alt": "Arjun casual photo", "caption": "Casual Day Out" },
+    { "id": 6, "src": "/images/gallery/g6.jpg", "alt": "Arjun with family", "caption": "With Family" }
+  ]
+}

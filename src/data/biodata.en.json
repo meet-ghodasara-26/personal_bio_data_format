@@ -1,0 +1,78 @@
+{
+  "hero": {
+    "fullName": "Arjun Patel",
+    "occupation": "Software Engineer",
+    "city": "Surat, Gujarat",
+    "tagline": "Seeking a life partner to build a beautiful journey together",
+    "shortIntro": "A passionate software engineer from Surat with a deep love for technology, travel, and Gujarati culture. Looking for a life partner who values family, has big dreams, and finds joy in simple moments.",
+    "profilePhoto": "/images/profile.jpg",
+    "social": {
+      "linkedin": "https://linkedin.com/in/arjunpatel",
+      "instagram": "https://instagram.com/arjunpatel",
+      "website": "https://arjunpatel.dev"
+    }
+  },
+  "personal": {
+    "fullName": "Arjun Maheshbhai Patel",
+    "dateOfBirth": "15 March 1997",
+    "age": "27 Years",
+    "height": "5 ft 10 in",
+    "weight": "72 kg",
+    "caste": "Patidar",
+    "subCaste": "Leuva Patidar",
+    "currentAddress": "A-204, Shyam Residency, Vesu, Surat - 395007, Gujarat",
+    "permanentAddress": "12, Patel Nagar, Anand - 388001, Gujarat"
+  },
+  "education": {
+    "highestQualification": "Bachelor of Technology (B.Tech)",
+    "degree": "B.Tech in Computer Science",
+    "college": "Sarvajanik College of Engineering & Technology",
+    "university": "Gujarat Technological University",
+    "passingYear": "2019"
+  },
+  "career": {
+    "occupation": "Software Engineer",
+    "company": "Infosys Limited",
+    "designation": "Senior Systems Engineer",
+    "workLocation": "Pune, Maharashtra"
+  },
+  "family": {
+    "fatherName": "Maheshbhai Patel",
+    "fatherOccupation": "Businessman (Textile)",
+    "motherName": "Seemaben Patel",
+    "motherOccupation": "Homemaker",
+    "sister1Name": "Pooja Patel",
+    "sister1MaritalStatus": "Married",
+    "sister2Name": "Riya Patel",
+    "sister2MaritalStatus": "Unmarried",
+    "familyType": "Joint Family",
+    "familyValues": "Traditional with Modern Values",
+    "nativePlace": "Anand, Gujarat",
+    "familyBackground": "A well-respected Patidar family from Anand, Gujarat. Father runs a successful textile business. Our family believes in maintaining strong cultural values while embracing modern education and career opportunities.",
+    "maternalGrandfatherName": "Rameshbhai Shah",
+    "maternalNativePlace": "Vadodara, Gujarat",
+    "mamaName": "Kalpeshbhai Shah"
+  },
+  "lifestyle": {
+    "foodPreference": "Vegetarian",
+    "hobbies": ["Coding", "Photography", "Reading", "Cricket"],
+    "interests": ["Technology", "Finance", "Travel", "Music"],
+    "languagesKnown": ["Gujarati", "Hindi", "English"],
+    "travelInterests": ["Mountains", "Historical Places", "Road Trips", "International Travel"],
+    "sportsInterests": ["Cricket", "Badminton", "Chess"],
+    "personalityTraits": ["Friendly", "Ambitious", "Family-Oriented", "Responsible", "Caring"],
+    "favouriteActivities": ["Cooking", "Trekking", "Reading Books", "Playing Guitar"]
+  },
+  "contact": {
+    "mobile": "+91 98765 43210",
+    "whatsapp": "+91 98765 43210",
+    "email": "arjun.patel@email.com",
+    "familyContactPerson": "Maheshbhai Patel (Father)",
+    "address": "A-204, Shyam Residency, Vesu, Surat - 395007, Gujarat"
+  },
+  "social": {
+    "linkedin": "https://linkedin.com/in/arjunpatel",
+    "instagram": "https://instagram.com/arjunpatel",
+    "website": "https://arjunpatel.dev"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "hero": {
+    "fullName": "અર્જુન પટેલ",
+    "occupation": "સોફ્ટવેર એન્જિનિયર",
+    "city": "સુરત, ગુજરાત",
+    "tagline": "એક સુંદર જીવન-સફર માટે જીવનસાથીની શોધ",
+    "shortIntro": "સુરતથી એક ઉત્સાહી સોફ્ટવેર એન્જિનિયર, ટેક્નોલોજી, પ્રવાસ અને ગુજરાતી સંસ્કૃતિ પ્રત્યે ઊંડો પ્રેમ ધરાવે છે. એવા જીવનસાથીની શોધ છે જે પરિવારને મહત્ત્વ આપે, મોટા સ્વપ્ન જુએ અને નાની ક્ષણોમાં આનંદ શોધે.",
+    "profilePhoto": "/images/profile.jpg",
+    "social": {
+      "linkedin": "https://linkedin.com/in/arjunpatel",
+      "instagram": "https://instagram.com/arjunpatel",
+      "website": "https://arjunpatel.dev"
+    }
+  },
+  "personal": {
+    "fullName": "અર્જુન મહેશભાઈ પટેલ",
+    "dateOfBirth": "૧૫ માર્ચ ૧૯૯૭",
+    "age": "૨૭ વર્ષ",
+    "height": "૫ ફૂટ ૧૦ ઈંચ",
+    "weight": "૭૨ કિ.ગ્રા.",
+    "caste": "પટીદાર",
+    "subCaste": "લેઉવા પટીદાર",
+    "currentAddress": "એ-૨૦૪, શ્યામ રેસિડેન્સી, વેસુ, સુરત - ૩૯૫૦૦૭, ગુજરાત",
+    "permanentAddress": "૧૨, પટેલ નગર, આણંદ - ૩૮૮૦૦૧, ગુજરાત"
+  },
+  "education": {
+    "highestQualification": "બેચલર ઓફ ટેક્નોલોજી (B.Tech)",
+    "degree": "B.Tech ઇન કમ્પ્યુટર સાયન્સ",
+    "college": "સાર્વજનિક કૉલેજ ઓફ એન્જિનિયરિંગ અને ટેક્નોલોજી",
+    "university": "ગુજરાત ટેક્નોલોજિકલ યુનિવર્સિટી",
+    "passingYear": "૨૦૧૯"
+  },
+  "career": {
+    "occupation": "સોફ્ટવેર એન્જિનિયર",
+    "company": "ઇન્ફોસિસ લિમિટેડ",
+    "designation": "સિનિયર સિસ્ટમ્સ એન્જિનિયર",
+    "workLocation": "પૂણે, મહારાષ્ટ્ર"
+  },
+  "family": {
+    "fatherName": "મહેશભાઈ પટેલ",
+    "fatherOccupation": "વ્યવસાયી (કાપડ)",
+    "motherName": "સીમાબેન પટેલ",
+    "motherOccupation": "ગૃહિણી",
+    "sister1Name": "પૂજા પટેલ",
+    "sister1MaritalStatus": "પરિણીત",
+    "sister2Name": "રિયા પટેલ",
+    "sister2MaritalStatus": "અપરિણીત",
+    "familyType": "સંયુક્ત કુટુંબ",
+    "familyValues": "પરંપરાગત આધુનિક મૂલ્યો સાથે",
+    "nativePlace": "આણંદ, ગુજરાત",
+    "familyBackground": "આણંદ, ગુજરાતથી એક સન્માનિત પટીદાર પરિવાર. પિતા સફળ કાપડ વ્યવસાય ચલાવે છે. અમારો પરિવાર આધુનિક શિક્ષણ અને કારકિર્દીની તકોને અપનાવતી વખતે મજબૂત સાંસ્કૃતિક મૂલ્યો જાળવવામાં માને છે.",
+    "maternalGrandfatherName": "રમેશભાઈ શાહ",
+    "maternalNativePlace": "વડોદરા, ગુજરાત",
+    "mamaName": "કલ્પેશભાઈ શાહ"
+  },
+  "lifestyle": {
+    "foodPreference": "શાકાહારી",
+    "hobbies": ["કોડિંગ", "ફોટોગ્રાફી", "વાંચન", "ક્રિકેટ"],
+    "interests": ["ટેક્નોલોજી", "ફાઇનાન્સ", "પ્રવાસ", "સંગીત"],
+    "languagesKnown": ["ગુજરાતી", "હિન્દી", "અંગ્રેજી"],
+    "travelInterests": ["પર્વતો", "ઐતિહાસિક સ્થળો", "રોડ ટ્રિપ", "આંતરરાષ્ટ્રીય પ્રવાસ"],
+    "sportsInterests": ["ક્રિકેટ", "બેડમિન્ટન", "શતરંજ"],
+    "personalityTraits": ["મૈત્રીપૂર્ણ", "મહત્ત્વાકાંક્ષી", "પરિવાર-લક્ષી", "જવાબદાર", "કાળજીપૂર્ણ"],
+    "favouriteActivities": ["રસોઈ", "ટ્રેકિંગ", "પુસ્તક વાંચવા", "ગિટાર વગાડવું"]
+  },
+  "contact": {
+    "mobile": "+૯૧ ૯૮૭૬૫ ૪૩૨૧૦",
+    "whatsapp": "+૯૧ ૯૮૭૬૫ ૪૩૨૧૦",
+    "email": "arjun.patel@email.com",
+    "familyContactPerson": "મહેશભાઈ પટેલ (પિતા)",
+    "address": "એ-૨૦૪, શ્યામ રેસિડેન્સી, વેસુ, સુરત - ૩૯૫૦૦૭, ગુજરાત"
+  },
+  "social": {
+    "linkedin": "https://linkedin.com/in/arjunpatel",
+    "instagram": "https://instagram.com/arjunpatel",
+    "website": "https://arjunpatel.dev"
+  }
+}
